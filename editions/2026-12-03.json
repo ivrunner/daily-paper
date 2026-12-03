@@ -1,0 +1,974 @@
+{
+ "date": "2026-12-03",
+ "built_at": "2026-12-03T06:28:28.009428-05:00",
+ "volume": 1,
+ "issue": 52,
+ "lead": {
+  "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+  "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+  "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
+  "source": "The Verge",
+  "section_slug": "technology",
+  "published": "2026-12-03T02:27:25+00:00",
+  "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
+  "also_covered_by": [
+   "Broadband Breakfast"
+  ]
+ },
+ "front": [
+  {
+   "title": "You can now build apps with AI coding agents in FileMaker Pro",
+   "link": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+   "summary": "Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps. Here are the details. more…",
+   "source": "9to5Mac",
+   "section_slug": "apple",
+   "published": "2026-12-02T22:27:34+00:00",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/filemaker-ai.jpg?quality=82&strip=all&w=1600",
+   "also_covered_by": [
+    "AppleInsider"
+   ]
+  },
+  {
+   "title": "Micah Parsons shares what Myles Garrett said to him after Packers loss to Rams",
+   "link": "https://sports.yahoo.com/nfl/articles/micah-parsons-shares-myles-garrett-112000824.html",
+   "summary": "After the Green Bay Packers lost to the Los Angeles Rams on November 26, Micah Parsons shared what he discussed with Myles Garrett following the game. Micah Parsons and Myles Garrett are without question two of the best defensive players in the NFL.",
+   "source": "Yahoo Sports",
+   "section_slug": "sports",
+   "published": "2026-12-03T11:20:00+00:00",
+   "image_url": "https://media.zenfs.com/en/hitc_articles_832/858a686e09c774dcfecad6a0dee251b6.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "5 Ironman Races Tailored to Your Swim Strengths (and Weaknesses)",
+   "link": "https://www.triathlete.com/events/5-ironman-races-for-your-best-swim/",
+   "summary": "Whether you're a strong swimmer or a nervous one, there's a race here for you. Read the full article at 5 Ironman Races Tailored to Your Swim Strengths (and Weaknesses) on Triathlete .",
+   "source": "Triathlete",
+   "section_slug": "endurance",
+   "published": "2026-12-02T13:25:13+00:00",
+   "image_url": "https://cdn.triathlete.com/wp-content/uploads/2026/11/Ironman-Wales-PC-Ironman-1-scaled.jpg?width=1200",
+   "also_covered_by": []
+  },
+  {
+   "title": "What the SNL ‘Sister’ sketch missed: Your sister’s savings are not a senior-care plan",
+   "link": "https://www.fastcompany.com/91650765/what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=1&partner=newsletter&campaign_date=12032026",
+   "summary": "The idea that a sister is ‘completely free’ obscures the real price: her time, health, career, and income.",
+   "source": "Fast Company",
+   "section_slug": "leadership",
+   "published": "2026-12-03T10:55:00+00:00",
+   "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91650765-what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "gaiia expands Series B to $62.5 million to modernize the telecom industry",
+   "link": "https://bbcmag.com/gaiia-expands-series-b-to-62-5-million-to-modernize-the-telecom-industry/",
+   "summary": "Company News Press Releases JMI Equity and Inovia Capital double down after gaiia doubles revenue in under six months, accelerating investment in product development, AI, and engineering talent for communications providers. QUEBEC CITY, QUEBEC (December 1, 2026) — gaiia, the AI-native operating system for communications service providers (CSPs), today announced the expansion of its Series […]",
+   "source": "Broadband Communities",
+   "section_slug": "fiber-telecom",
+   "published": "2026-12-02T18:39:51+00:00",
+   "image_url": "https://bbcmag.com/wp-content/uploads/2026/12/gaiia-b-final_a_light_1880x985-768x402.png",
+   "also_covered_by": [
+    "Fierce Network"
+   ]
+  },
+  {
+   "title": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
+   "link": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
+   "summary": "A vote last month over union recognition among UK staff at GTA 6 studio Rockstar resulted in 1,163 of the 1600 or so workers polled voting against. A new report from Bloomberg has shed some light on the factors which influenced only around 25% of those workers voting in favour of formally recognised representation by the International Workers of Great…",
+   "source": "Rock Paper Shotgun",
+   "section_slug": "video-games",
+   "published": "2026-12-03T11:27:30+00:00",
+   "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "also_covered_by": []
+  }
+ ],
+ "sections": [
+  {
+   "number": 1,
+   "name": "Technology",
+   "slug": "technology",
+   "articles": [
+    {
+     "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+     "link": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+     "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
+     "source": "The Verge",
+     "section_slug": "technology",
+     "published": "2026-12-03T02:27:25+00:00",
+     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "also_covered_by": [
+      "Broadband Breakfast"
+     ]
+    },
+    {
+     "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+     "link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+     "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+     "source": "TechCrunch",
+     "section_slug": "technology",
+     "published": "2026-12-03T11:00:00+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "Amazon just broke its own record for the largest launch contract in history",
+     "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+     "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+     "source": "Ars Technica",
+     "section_slug": "technology",
+     "published": "2026-12-03T10:31:08+00:00",
+     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+     "source": "The Verge",
+     "section_slug": "technology",
+     "published": "2026-12-03T10:28:30+00:00",
+     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "also_covered_by": []
+    },
+    {
+     "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+     "link": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+     "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+     "source": "TechCrunch",
+     "section_slug": "technology",
+     "published": "2026-12-03T05:00:00+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+     "source": "TechCrunch",
+     "section_slug": "technology",
+     "published": "2026-12-03T02:10:36+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+     "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+     "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+     "source": "TechCrunch",
+     "section_slug": "technology",
+     "published": "2026-12-03T01:44:59+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "Here's what we know about China's recent test of a space weapon",
+     "link": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+     "summary": "The test unfolded several hundred miles above Earth in late October.",
+     "source": "Ars Technica",
+     "section_slug": "technology",
+     "published": "2026-12-03T00:54:35+00:00",
+     "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2268527287-1152x648.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+     "link": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+     "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gaming culture.\" The price of the auction on eBay, as […]",
+     "source": "The Verge",
+     "section_slug": "technology",
+     "published": "2026-12-02T23:27:44+00:00",
+     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/s-l1600-2.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "also_covered_by": []
+    },
+    {
+     "title": "The iPhone Duo might have more hinge issues",
+     "link": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+     "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+     "source": "The Verge",
+     "section_slug": "technology",
+     "published": "2026-12-02T23:04:30+00:00",
+     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268762_iPhone_Duo_AKrales_1191.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "also_covered_by": []
+    },
+    {
+     "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+     "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+     "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+     "source": "TechCrunch",
+     "section_slug": "technology",
+     "published": "2026-12-02T22:44:41+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+     "link": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+     "summary": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+     "source": "The Verge",
+     "section_slug": "technology",
+     "published": "2026-12-02T22:02:39+00:00",
+     "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Clearer-consolidated-in-meeting-badges-for-recording-transcripts-and-Take-notes-for-me-in-Google-Meet-7412.png?quality=90&strip=all&crop=0,0,100,74.66384180791",
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "name": "Apple",
+   "slug": "apple",
+   "articles": [
+    {
+     "title": "You can now build apps with AI coding agents in FileMaker Pro",
+     "link": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+     "summary": "Apple-owned Claris today rolled out early access to its Agentic Development Kit for FileMaker, which lets users connect AI coding tools to FileMaker Pro to build and modify custom business apps. Here are the details. more…",
+     "source": "9to5Mac",
+     "section_slug": "apple",
+     "published": "2026-12-02T22:27:34+00:00",
+     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/filemaker-ai.jpg?quality=82&strip=all&w=1600",
+     "also_covered_by": [
+      "AppleInsider"
+     ]
+    },
+    {
+     "title": "Apple Backs US Warning Over AI Threat to Encryption",
+     "link": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+     "summary": "Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle have issued an extraordinary late-night joint statement urging organizations to adopt post-quantum encryption \"as soon as possible.\" The full statement: \"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and…",
+     "source": "MacRumors",
+     "section_slug": "apple",
+     "published": "2026-12-03T10:30:21+00:00",
+     "image_url": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Apple and other tech giants back US government’s new encryption guidance",
+     "link": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+     "summary": "As highlighted in a joint statement published on Anthropic’s website, Apple is among eight major technology companies backing the US government’s call to accelerate the transition to post-quantum cryptography following recent advances in AI. Here are the details. more…",
+     "source": "9to5Mac",
+     "section_slug": "apple",
+     "published": "2026-12-03T04:13:11+00:00",
+     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/how-to-get-imessage-quantum-security-1.jpg?quality=82&strip=all&w=1600",
+     "also_covered_by": []
+    },
+    {
+     "title": "How to back up your Mac after macOS 27 drops Time Capsule support",
+     "link": "https://appleinsider.com/inside/macos-golden-gate/tips/how-to-back-up-your-mac-after-macos-27-drops-time-capsule-support?utm_source=rss",
+     "summary": "Apple's Time Machine makes it easy to back up your Mac in macOS 27 , but the loss of support for older network backup hardware means some users will need to change how they protect their files. Here's how to set up Time Machine and keep your data safe. External hard drives Time Machine remains built into macOS 27 Golden…",
+     "source": "AppleInsider",
+     "section_slug": "apple",
+     "published": "2026-12-03T04:04:36+00:00",
+     "image_url": "https://media.appleinsider.com/gallery/69908-147465-F690BD85-2877-424A-BF5D-F04B7BAE2759-xl.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Apple's HomeView is Backordered Into February",
+     "link": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
+     "summary": "Apple seems to have underestimated demand for the HomeView, because the new home hub appears to be in short supply. New HomeView orders placed on Apple's U.S. site won't ship out for 8 to 10 weeks, putting delivery estimates into February. If you want a HomeView ahead of the holidays, you might have luck with in-store pickup, as some retail…",
+     "source": "MacRumors",
+     "section_slug": "apple",
+     "published": "2026-12-02T23:57:13+00:00",
+     "image_url": "https://images.macrumors.com/article-new/2026/10/homeview-entertainment-feature-1.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Save $1,200 on Apple's 16-inch MacBook Pro M5 Max with 128GB RAM",
+     "link": "https://appleinsider.com/articles/26/12/02/save-1200-on-apples-16-inch-macbook-pro-m5-max-with-128gb-ram?utm_source=rss",
+     "summary": "An exclusive $1,200 discount is available exclusively to AppleInsider readers, delivering the lowest price available for the M5 Max 16-inch MacBook Pro with 128GB of RAM and 4TB of storage. Save up to $1,200 on a loaded M5 Max MacBook Pro - Image credit: Apple The exclusive $1,200 discount* brings the cost of Apple's loaded 16-inch MacBook Pro with an…",
+     "source": "AppleInsider",
+     "section_slug": "apple",
+     "published": "2026-12-02T23:50:41+00:00",
+     "image_url": "https://media.appleinsider.com/gallery/70116-147794-m5-max-128gb-macbook-pro-1200-off-xl.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Proton Mail expands encrypted email content search to iOS",
+     "link": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+     "summary": "Users who rely on Proton’s email service to keep their communications private can now search the contents of their encrypted emails directly from the iOS app. Here are the details. more…",
+     "source": "9to5Mac",
+     "section_slug": "apple",
+     "published": "2026-12-02T23:24:14+00:00",
+     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/proton-mail-search.jpg?quality=82&strip=all&w=1600",
+     "also_covered_by": []
+    },
+    {
+     "title": "CARROT Weather Adds Almanac for Personal Weather History",
+     "link": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac/",
+     "summary": "Popular iPhone weather app CARROT Weather got a major update today with a new Almanac feature for looking back at personal weather history. Almanac lets you see the weather you've experienced across every place you've been instead of showing weather data from a single location. If you've used CARROT Weather for several years, you can see data going back to…",
+     "source": "MacRumors",
+     "section_slug": "apple",
+     "published": "2026-12-02T23:01:59+00:00",
+     "image_url": "https://images.macrumors.com/article-new/2026/12/carrot-weather-almanac.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "9to5Mac Daily: December 2, 2026 – Spotify Wrapped, more",
+     "link": "https://9to5mac.com/2026/12/02/daily-december-2-2026/",
+     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players. Sponsored by Backblaze : Backup you can rely on. Save 20% with code 9to5daily . more…",
+     "source": "9to5Mac",
+     "section_slug": "apple",
+     "published": "2026-12-02T22:55:01+00:00",
+     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&strip=all&w=1600",
+     "also_covered_by": []
+    },
+    {
+     "title": "Apple pulls fake Meta Ads Manager apps, but ignores the larger pattern",
+     "link": "https://appleinsider.com/articles/26/12/02/apple-pulls-fake-meta-ads-manager-apps-but-ignores-the-larger-pattern?utm_source=rss",
+     "summary": "Following an extensive investigation, and a lack of initial discovery by Apple, more than a dozen apps that covertly impersonated Meta Ads Manager were removed from the App Store . More than a dozen Meta Ads Manager apps were removed from the App Store. Image Credit: Meta. Although Apple has an established process of reviewing all apps developers submit to…",
+     "source": "AppleInsider",
+     "section_slug": "apple",
+     "published": "2026-12-02T22:32:06+00:00",
+     "image_url": "https://media.appleinsider.com/gallery/70115-147795-63333-131603-46460-90566-45329-88208-Meta-Logo-xl-xl-xl-xl.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Instagram Cracking Down on Unlabeled Realistic AI Content",
+     "link": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+     "summary": "Instagram today said it is making unlabeled realistic AI content ineligible to appear in recommendations on the social network. Creators who do not label AI posts will see a notice that their content's reach has been limited. To be eligible for recommendations, creators can self-disclose that their content was made with AI or request a review if a mistake was…",
+     "source": "MacRumors",
+     "section_slug": "apple",
+     "published": "2026-12-02T22:12:02+00:00",
+     "image_url": "https://images.macrumors.com/article-new/2021/03/Instagram-Feature-2.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "No new AirPods Pro this year, but this feature makes mine sound brand new",
+     "link": "https://9to5mac.com/2026/12/02/no-new-airpods-pro-this-year-but-this-feature-makes-mine-sound-brand-new/",
+     "summary": "Apple hasn’t released new AirPods Pro this year, but one software feature has made my existing pair sound brand new. The difference came from adjusting the EQ to my liking. AirPods Pro 3 ($189, reg. $249) arrived last September, and they remain Apple’s latest Pro earbuds. This year, Apple added something AirPods users have wanted for a long time: custom…",
+     "source": "9to5Mac",
+     "section_slug": "apple",
+     "published": "2026-12-02T21:52:42+00:00",
+     "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/airpods-pro-3-sound-vibrations.jpg?quality=82&strip=all&w=1600",
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "name": "Sports",
+   "slug": "sports",
+   "articles": [
+    {
+     "title": "Micah Parsons shares what Myles Garrett said to him after Packers loss to Rams",
+     "link": "https://sports.yahoo.com/nfl/articles/micah-parsons-shares-myles-garrett-112000824.html",
+     "summary": "After the Green Bay Packers lost to the Los Angeles Rams on November 26, Micah Parsons shared what he discussed with Myles Garrett following the game. Micah Parsons and Myles Garrett are without question two of the best defensive players in the NFL.",
+     "source": "Yahoo Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:20:00+00:00",
+     "image_url": "https://media.zenfs.com/en/hitc_articles_832/858a686e09c774dcfecad6a0dee251b6.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Bayern appealing Joshua Kimmich's 3-game ban for hair-pulling",
+     "link": "https://sports.yahoo.com/soccer/articles/bayern-appealing-joshua-kimmichs-3-112244476.html",
+     "summary": "MUNICH (AP) — Bayern Munich is appealing against Joshua Kimmich’s three-game ban for pulling an opponent’s hair, sporting director Christoph Freund said on Thursday.Kimmich, the Bayern captain while Manuel Neuer is injured, was sanctioned by the German soccer association ’s sports court on Tuesday for “an act of violent conduct against an opponent.",
+     "source": "Yahoo Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:22:44+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "How to follow the FA Cup on the BBC this weekend",
+     "link": "https://sports.yahoo.com/soccer/articles/fa-cup-bbc-weekend-111948494.html",
+     "summary": "Our Ask Me Anything experts explain how to follow the FA Cup second round on TV and radio this weekend.",
+     "source": "Yahoo Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:19:48+00:00",
+     "image_url": "https://media.zenfs.com/en/bbc_us_articles_995/0933f982120f1afdc3f7cacc4f39187a.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Crawley owner Khalili 'learning from mistakes'",
+     "link": "https://sports.yahoo.com/soccer/articles/crawley-owner-khalili-learning-mistakes-083713577.html",
+     "summary": "Reds owner Raphael Khalili discusses recent managerial and board changes as the club also appoints a new head of player recruitment.",
+     "source": "Yahoo Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:18:29+00:00",
+     "image_url": "https://a1.api.bbc.co.uk/hit.xiti/?s=646754&p=sport.football.articles.cm4gn9y48j7vo.page&x1=%5Burn%3Abbc%3Aoptimo%3Aasset%3Acm4gn9y48j7vo%5D&x4=%5Ben-gb%5D&x5=%5Bhttps%3A%2F%2Fwww.bbc.com%2Fsport%2Ffootball%2Farticles%2Fcm4gn9y48j7vo%5D&x7=%5Barticle%5D&x8=%5Bsynd_nojs_ISAPI%5D&x9=%5BCrawley+owner+Khalili+%27learning+from+mistakes%27%5D&x11=%5B2026-12-03T08%3A37%3A08.662Z%5D&x12=%5B2026-12-03T11%3A17%3A12.417Z%5D&x19=%5Byahoo.north.america%5D",
+     "also_covered_by": []
+    },
+    {
+     "title": "CBF hosts 2026 Brazilian Football Awards this Thursday",
+     "link": "https://sports.yahoo.com/soccer/articles/cbf-hosts-2026-brazilian-football-111800139.html",
+     "summary": "2026 Brazilian Football Awards will honor standout players, coaches, referees and clubs from the Brasileirão Feminino A1 and Brasileirão Série ACredits: CBFThe CBF will host the Brazilian Football ...",
+     "source": "Yahoo Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:18:00+00:00",
+     "image_url": "https://media.zenfs.com/en/cbf_articles_956/44cb0e05e70f855220512b026f676b8b.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Ranking the top 25 QBs of the 21st century: Where Patrick Mahomes, Matthew Stafford stack up",
+     "link": "https://www.cbssports.com/nfl/news/ranking-the-top-25-qbs-of-the-21st-century-where-patrick-mahomes-matthew-stafford-stack-up/",
+     "summary": "A rundown of the NFL's top 25 quarterbacks since 2000, broken down into four tiers",
+     "source": "CBS Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T11:00:34+00:00",
+     "image_url": "https://sportshub.cbsistatic.com/i/2026/12/02/17df6e2c-2c33-448d-9802-d5cd7315c88b/qb.png",
+     "also_covered_by": []
+    },
+    {
+     "title": "Five days after critical gaffes, Mark Pope's sharp pivots leads Kentucky to a stunning upset of No. 2 Virginia",
+     "link": "https://www.cbssports.com/college-basketball/news/kentucky-upsets-virginia-mark-pope-milan-momcilovic/",
+     "summary": "Kentucky shocked No. 2 Virginia with an out-of-nowhere, 15-point comeback on the road. Here's how it happened",
+     "source": "CBS Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T03:25:53+00:00",
+     "image_url": "https://sportshub.cbsistatic.com/i/2026/12/03/7b4ce169-f457-47a7-8c33-885e9f1d71be/pope.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Florida coach defends dismissal of Kiyomi McMiller, two others after altercation: 'Character is everything'",
+     "link": "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/",
+     "summary": "Police are reportedly investigating the incident, which led to the dismissal of one of the nation's leading scorers",
+     "source": "CBS Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T03:21:36+00:00",
+     "image_url": "https://sportshub.cbsistatic.com/i/2026/12/01/ab6e165c-6691-40ba-b416-ca4a0cd77130/mcmiller-imagn.png",
+     "also_covered_by": []
+    },
+    {
+     "title": "Cincinnati nearing hire of Jay Hill: Bearcats eyeing Michigan DC as next coach after firing Scott Satterfield",
+     "link": "https://www.cbssports.com/college-football/news/cincinnati-hires-jay-hill-bearcats-football-coach/",
+     "summary": "Hill, formerly the head coach at Weber State and defensive coordinator at BYU, has been a rare bright spot this season in Ann Arbor",
+     "source": "CBS Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T02:42:29+00:00",
+     "image_url": "https://sportshub.cbsistatic.com/i/2026/12/03/5af8c4db-b416-4611-920e-937e35b2b561/jay-hill-getty.png",
+     "also_covered_by": []
+    },
+    {
+     "title": "NBA rumors: Pelicans, Suns making progress on potential Dejounte Murray for Jalen Green trade",
+     "link": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/",
+     "summary": "Murray requested a trade from New Orleans last month while Green has struggled in Phoenix",
+     "source": "CBS Sports",
+     "section_slug": "sports",
+     "published": "2026-12-03T02:17:58+00:00",
+     "image_url": "https://sportshub.cbsistatic.com/i/2026/12/03/5b4ee982-2077-41f1-950a-636221ae8301/murray-getty.png",
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "name": "Endurance",
+   "slug": "endurance",
+   "articles": [
+    {
+     "title": "5 Ironman Races Tailored to Your Swim Strengths (and Weaknesses)",
+     "link": "https://www.triathlete.com/events/5-ironman-races-for-your-best-swim/",
+     "summary": "Whether you're a strong swimmer or a nervous one, there's a race here for you. Read the full article at 5 Ironman Races Tailored to Your Swim Strengths (and Weaknesses) on Triathlete .",
+     "source": "Triathlete",
+     "section_slug": "endurance",
+     "published": "2026-12-02T13:25:13+00:00",
+     "image_url": "https://cdn.triathlete.com/wp-content/uploads/2026/11/Ironman-Wales-PC-Ironman-1-scaled.jpg?width=1200",
+     "also_covered_by": []
+    },
+    {
+     "title": "Strava’s latest data reveals who’s running fastest and how they’re training",
+     "link": "https://runningmagazine.ca/the-scene/stravas-latest-data-reveals-whos-running-fastest-and-how-theyre-training/",
+     "summary": "Young runners are racking up PBs, and even the most dedicated athletes on Strava are taking regular rest days",
+     "source": "Canadian Running",
+     "section_slug": "endurance",
+     "published": "2026-12-02T20:21:33+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "Runners must break the marathon world record this Sunday in Valencia, or lose the million-euro prize",
+     "link": "https://runningmagazine.ca/the-scene/runners-must-break-the-marathon-world-record-this-sunday-in-valencia-or-lose-the-million-euro-prize/",
+     "summary": "The Valencia Marathon's €1 million bonus has gone unclaimed since it was introduced in 2023, and Sunday's race could be the last chance to cash in",
+     "source": "Canadian Running",
+     "section_slug": "endurance",
+     "published": "2026-12-02T18:14:34+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "How a December run streak could set you up for a personal best this spring",
+     "link": "https://runningmagazine.ca/sections/training/how-a-december-run-streak-could-set-you-up-for-a-personal-best-this-spring/",
+     "summary": "Running a little every day over the holidays will help you build a solid base before spring race training begins",
+     "source": "Canadian Running",
+     "section_slug": "endurance",
+     "published": "2026-12-02T16:23:32+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "FIRST LOOK : Salomon S/LAB SLR Max",
+     "link": "https://runningmagazine.ca/sections/gear/first-look-salomon-s-lab-slr-max/",
+     "summary": "The Salomon S/LAB SLR Max is the brand's newest venture into road running, and offers a super-max-cushion training option",
+     "source": "Canadian Running",
+     "section_slug": "endurance",
+     "published": "2026-12-02T14:30:10+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "name": "Leadership",
+   "slug": "leadership",
+   "articles": [
+    {
+     "title": "What the SNL ‘Sister’ sketch missed: Your sister’s savings are not a senior-care plan",
+     "link": "https://www.fastcompany.com/91650765/what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=1&partner=newsletter&campaign_date=12032026",
+     "summary": "The idea that a sister is ‘completely free’ obscures the real price: her time, health, career, and income.",
+     "source": "Fast Company",
+     "section_slug": "leadership",
+     "published": "2026-12-03T10:55:00+00:00",
+     "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91650765-what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Before setting your 2027 goals, ask yourself these 5 uncomfortable questions",
+     "link": "https://www.fastcompany.com/91635157/before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=2&partner=newsletter&campaign_date=12032026",
+     "summary": "The leadership style that got you here can be exactly the thing holding you back now.",
+     "source": "Fast Company",
+     "section_slug": "leadership",
+     "published": "2026-12-03T10:37:00+00:00",
+     "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91635157-before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "What does it want?",
+     "link": "https://seths.blog/2026/12/what-does-it-want-2/",
+     "summary": "The system doesn’t actually ‘want’ anything, but asking the question helps us understand what we might want to do next. We don’t give the system what it wants because it wants it. We do it because we benefit, because feeding the system helps us get (at least for a while) where we hope to go. […]",
+     "source": "Seth Godin",
+     "section_slug": "leadership",
+     "published": "2026-12-03T10:03:00+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "8 of Warren Buffett’s greatest pieces of advice",
+     "link": "https://www.fastcompany.com/91651570/8-of-warren-buffetts-greatest-pieces-of-advice?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=3&partner=newsletter&campaign_date=12032026",
+     "summary": "The legendary investor was revered not only for his financial insight but also for his wisdom on leading a successful, fulfilling life.",
+     "source": "Fast Company",
+     "section_slug": "leadership",
+     "published": "2026-12-02T15:40:01+00:00",
+     "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-2-91651570-warren-buffets-greatest-lessons.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Stop killing your management survivors: the hidden cost of AI layoffs",
+     "link": "https://www.fastcompany.com/91629142/stop-killing-your-survivors-the-hidden-management-cost-of-ai-layoffs-ai-leadership-managers?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=4&partner=newsletter&campaign_date=12032026",
+     "summary": "As businesses flatten structures, the managers left behind are paying a price.",
+     "source": "Fast Company",
+     "section_slug": "leadership",
+     "published": "2026-12-02T15:21:20+00:00",
+     "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91629142-hidden-cost-of-ai-layoffs.jpg",
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "name": "Fiber & Telecom",
+   "slug": "fiber-telecom",
+   "articles": [
+    {
+     "title": "gaiia expands Series B to $62.5 million to modernize the telecom industry",
+     "link": "https://bbcmag.com/gaiia-expands-series-b-to-62-5-million-to-modernize-the-telecom-industry/",
+     "summary": "Company News Press Releases JMI Equity and Inovia Capital double down after gaiia doubles revenue in under six months, accelerating investment in product development, AI, and engineering talent for communications providers. QUEBEC CITY, QUEBEC (December 1, 2026) — gaiia, the AI-native operating system for communications service providers (CSPs), today announced the expansion of its Series […]",
+     "source": "Broadband Communities",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T18:39:51+00:00",
+     "image_url": "https://bbcmag.com/wp-content/uploads/2026/12/gaiia-b-final_a_light_1880x985-768x402.png",
+     "also_covered_by": [
+      "Fierce Network"
+     ]
+    },
+    {
+     "title": "Carriers moved their bad Q3 numbers out of the spotlight",
+     "link": "https://www.lightreading.com/smartphones-devices/carriers-moved-their-bad-q3-numbers-out-of-the-spotlight",
+     "summary": "T-Mobile wouldn't give its Q3 postpaid phone churn. Recon Analytics puts it at 0.98%, up from 0.85%, and says phone accounts, not broadband, drove the increase.",
+     "source": "Light Reading",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T10:00:00+00:00",
+     "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt8bc1df4552eb3710/65046567b30caaeaed0cafcc/Red_landline_phone_receivers_hanging.jpg?width=720&quality=80&disable=upscale",
+     "also_covered_by": []
+    },
+    {
+     "title": "Greenwatch: Telcos plan for more extreme weather as climate talks stall",
+     "link": "https://www.lightreading.com/sustainability/greenwatch-telcos-plan-for-more-extreme-weather-as-climate-action-stalls",
+     "summary": "In a roundup of November's telecom sustainability news, we look at the growing need for network resilience, as well as energy efficient AI use.",
+     "source": "Light Reading",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T09:00:00+00:00",
+     "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3eaa1e21b6ba9378/6511bf453da3ec53dd4396af/Sun_emerging_over_planet_earth_.jpeg?width=720&quality=80&disable=upscale",
+     "also_covered_by": []
+    },
+    {
+     "title": "6G kitchen menaced by RAT infestation",
+     "link": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation",
+     "summary": "Telcos are demanding to know what 5G hardware can be upgraded to 6G. Without certainty, they want to keep their options open.",
+     "source": "Light Reading",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T08:30:00+00:00",
+     "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/bltc2ba188afb51b341/67e41469d1ef78c6978801f3/6G_on_a_screen_with_graphics.jpg?width=720&quality=80&disable=upscale",
+     "also_covered_by": []
+    },
+    {
+     "title": "Viettel, FPT Telecom roll out Starlink Internet services in Vietnam",
+     "link": "https://www.lightreading.com/satellite/viettel-fpt-telecom-roll-out-starlink-internet-services-in-vietnam",
+     "summary": "Viettel Telecom and FPT Telecom have both rolled out commercial Starlink satellite broadband services, marking a significant expansion of Starlink's presence in Vietnam.",
+     "source": "Light Reading",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T05:55:01+00:00",
+     "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt1acdeab443ed1a6c/6b1103f8c609a58a275f7bd6/Viettel_launches_Starlink_Internet_service_in_Vietnam.jpg?width=720&quality=80&disable=upscale",
+     "also_covered_by": []
+    },
+    {
+     "title": "Nvidia's Jensen Huang Faces a Widening Inquiry as Livid Lawmakers Demand Answers",
+     "link": "https://broadbandbreakfast.com/nvidias-jensen-huang-faces-a-widening-inquiry-as-livid-lawmakers-demand-answers/",
+     "summary": "He made a brief return to Capitol Hill on Wednesday then dashed to his company’s tech conference in downtown Washington",
+     "source": "Broadband Breakfast",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T01:19:56+00:00",
+     "image_url": "https://storage.ghost.io/c/29/97/29976d9d-89ea-4c77-8c0b-0e8a0eafed35/content/images/2026/12/AP26336645156974.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Panelists Debate Federal Preemption as States Take Lead on AI Regulation",
+     "link": "https://broadbandbreakfast.com/panelists-debate-federal-preemption-as-states-take-lead-on-ai-regulation/",
+     "summary": "A Utah lawmaker, technology industry representative and privacy advocate offered competing views",
+     "source": "Broadband Breakfast",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-03T00:52:36+00:00",
+     "image_url": "https://storage.ghost.io/c/29/97/29976d9d-89ea-4c77-8c0b-0e8a0eafed35/content/images/2026/12/img_3513.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "AT&T to FCC: Take a Close Look at SpaceX-Grain Deal",
+     "link": "https://broadbandbreakfast.com/at-t-to-fcc-take-a-close-look-at-spacex-grain-deal/",
+     "summary": "Ukrainian groups and Frequency Forward wanted the deal blocked over SpaceX service restrictions in Ukraine",
+     "source": "Broadband Breakfast",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T21:55:06+00:00",
+     "image_url": "https://storage.ghost.io/c/29/97/29976d9d-89ea-4c77-8c0b-0e8a0eafed35/content/images/2026/12/AP26281641070035-1.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "AMD snags ex-Intel, Ampere exec to lead its data center GPU business",
+     "link": "https://www.fierce-network.com/newswire/amd-snags-ex-intel-ampere-exec-lead-its-data-center-gpu-business",
+     "summary": "Jeff Wittich will be responsible for driving roadmap execution and accelerate adoption of AMD Instinct solutions.",
+     "source": "Fierce Network",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T19:32:00+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    },
+    {
+     "title": "Thumann Excluded from Senate Republicans’ Package of Trump Nominees",
+     "link": "https://broadbandbreakfast.com/thuman-excluded-from-senate-republicans-package-of-trump-nominees/",
+     "summary": "Sen. Thom Tillis, R-N.C., put a hold on her nomination because she was not paired with a Democrat",
+     "source": "Broadband Breakfast",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T19:19:38+00:00",
+     "image_url": "https://storage.ghost.io/c/29/97/29976d9d-89ea-4c77-8c0b-0e8a0eafed35/content/images/2026/12/AP26272643413754-1.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Astronomers Warn SpaceX's Orbital Data Centers Could Threaten Night Sky",
+     "link": "https://broadbandbreakfast.com/astronomers-warn-spacexs-orbital-data-centers-could-threaten-night-sky/",
+     "summary": "SpaceX's proposed constellation of one million orbital data centers could disrupt astronomical research, science group says",
+     "source": "Broadband Breakfast",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T18:57:20+00:00",
+     "image_url": "https://storage.ghost.io/c/29/97/29976d9d-89ea-4c77-8c0b-0e8a0eafed35/content/images/2026/12/SPACEX-STARMIND-768x432-1.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "SpaceX could be eyeing Anterix’s spectrum next",
+     "link": "https://www.fierce-network.com/wireless/spacex-could-be-eyeing-anterixs-spectrum-next",
+     "summary": "After SpaceX's $8 billion spectrum grab, Anterix's 900 MHz airwaves are looking pretty good, but are they enough to interest a nationwide player?",
+     "source": "Fierce Network",
+     "section_slug": "fiber-telecom",
+     "published": "2026-12-02T17:43:00+00:00",
+     "image_url": null,
+     "also_covered_by": []
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "name": "Video Games",
+   "slug": "video-games",
+   "articles": [
+    {
+     "title": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
+     "link": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
+     "summary": "A vote last month over union recognition among UK staff at GTA 6 studio Rockstar resulted in 1,163 of the 1600 or so workers polled voting against. A new report from Bloomberg has shed some light on the factors which influenced only around 25% of those workers voting in favour of formally recognised representation by the International Workers of Great…",
+     "source": "Rock Paper Shotgun",
+     "section_slug": "video-games",
+     "published": "2026-12-03T11:27:30+00:00",
+     "image_url": "https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=690&quality=85&format=jpg&auto=webp",
+     "also_covered_by": []
+    },
+    {
+     "title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
+     "link": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+     "summary": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firmware, update 26.08-14.40.00, is 1.267 GB, and is available to download now. Of course, as ever the…",
+     "source": "Eurogamer",
+     "section_slug": "video-games",
+     "published": "2026-12-03T11:14:10+00:00",
+     "image_url": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=690&quality=85&format=jpg&auto=webp",
+     "also_covered_by": []
+    },
+    {
+     "title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
+     "link": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+     "summary": "Playing Folk Emerging over the summer got me thinking about Civ-likes and other strategy games that centre the act of migration – not just plonking down a settlement and layering it up over centuries, but steadily moving around a changeable world, out of both curiosity and necessity. In Arc of Icarus, it's very much a necessity. Developed by 13B Productions…",
+     "source": "Rock Paper Shotgun",
+     "section_slug": "video-games",
+     "published": "2026-12-03T11:01:10+00:00",
+     "image_url": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp",
+     "also_covered_by": []
+    },
+    {
+     "title": "Rockstar originally thought GTA 6 should have three protagonists, like GTA 5, before having a game-defining \"a-ha\" moment",
+     "link": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+     "summary": "The love story between Jason and Lucia that's at the heart of Grand Theft Auto 6 is one of the game's most defining aspects - but it wasn't always there. Rockstar has revealed that when it started working on a sequel to GTA 5 - which featured three playable characters - the developer thought the next game would follow suit…",
+     "source": "Eurogamer",
+     "section_slug": "video-games",
+     "published": "2026-12-03T09:32:20+00:00",
+     "image_url": "https://assetsio.gnwcdn.com/GTA-6-First-Impressions---Header.png?width=690&quality=85&format=jpg&auto=webp",
+     "also_covered_by": []
+    },
+    {
+     "title": "GTA 6 Players Want More Things to Spend Money on, but What They Really Want Is a Totally Different Game",
+     "link": "https://www.ign.com/articles/gta-6-players-want-more-things-to-spend-money-on-but-what-they-really-want-is-a-totally-different-game",
+     "summary": "With Jason and Lucia leaving town, why would they be seeking to build a business empire?",
+     "source": "IGN",
+     "section_slug": "video-games",
+     "published": "2026-12-03T09:26:12+00:00",
+     "image_url": "https://assets-prd.ignimgs.com/2026/11/27/vintage-vice-city-pack-vapid-stanier-02-1795782728767.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "5 Best Peanuts Comics About Christmas",
+     "link": "https://www.polygon.com/5-best-peanuts-comics-about-christmas/",
+     "summary": "During his 50 years drawing Peanuts, Charles Schulz published many Chistmas-themed comics. These are the five best.",
+     "source": "Polygon",
+     "section_slug": "video-games",
+     "published": "2026-12-03T09:00:17+00:00",
+     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23123846/charlie_brown_christmas.jpeg",
+     "also_covered_by": []
+    },
+    {
+     "title": "20 Years Later, Michael Caine's Most Heartbreaking Movie Is Still a Sci-Fi Masterpiece",
+     "link": "https://www.polygon.com/michael-caine-children-of-men-rec/",
+     "summary": "Michael Caine actor brought humor and kindness to the end of the world in Children of Men",
+     "source": "Polygon",
+     "section_slug": "video-games",
+     "published": "2026-12-03T02:00:18+00:00",
+     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jasper-michael-caine-in-his-home-in-children-of-men.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "PowerWash Simulator 2 Deserves a Place in the Cozy Gaming Hall of Fame",
+     "link": "https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/",
+     "summary": "PowerWash Simulator 2 skips farming, combat, and big drama, and still ranks among the coziest games around",
+     "source": "Polygon",
+     "section_slug": "video-games",
+     "published": "2026-12-03T02:00:18+00:00",
+     "image_url": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/10/powerwash-simulator-2-dirty-dj-booth.png",
+     "also_covered_by": []
+    },
+    {
+     "title": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+     "link": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+     "summary": "Rockstar Games has confirmed that it considered a third protagonist for GTA 6, and players may have even found some references to the unknown character.",
+     "source": "IGN",
+     "section_slug": "video-games",
+     "published": "2026-12-03T00:32:49+00:00",
+     "image_url": "https://assets-prd.ignimgs.com/2026/12/03/hybgs05wyaaefo7-1796257537251.jpeg",
+     "also_covered_by": []
+    },
+    {
+     "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
+     "link": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
+     "summary": "Former staff at id Software who were laid off as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time.",
+     "source": "IGN",
+     "section_slug": "video-games",
+     "published": "2026-12-03T00:11:29+00:00",
+     "image_url": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
+     "link": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
+     "summary": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash.",
+     "source": "IGN",
+     "section_slug": "video-games",
+     "published": "2026-12-02T23:18:43+00:00",
+     "image_url": "https://assets-prd.ignimgs.com/2026/11/17/gta-6-spekulationen-beziehungssystem-1794933650291.jpg",
+     "also_covered_by": []
+    },
+    {
+     "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
+     "link": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
+     "summary": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors.",
+     "source": "IGN",
+     "section_slug": "video-games",
+     "published": "2026-12-02T23:08:40+00:00",
+     "image_url": "https://assets-prd.ignimgs.com/2026/12/02/103-year-old-woman-competes-tekken-tournament-1796252716705.jpg",
+     "also_covered_by": []
+    }
+   ]
+  }
+ ],
+ "ticker": [
+  {
+   "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+   "link": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+   "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+   "source": "TechCrunch",
+   "section_slug": "technology",
+   "published": "2026-12-03T11:00:00+00:00",
+   "image_url": null,
+   "also_covered_by": []
+  },
+  {
+   "title": "Amazon just broke its own record for the largest launch contract in history",
+   "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+   "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+   "source": "Ars Technica",
+   "section_slug": "technology",
+   "published": "2026-12-03T10:31:08+00:00",
+   "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "Apple Backs US Warning Over AI Threat to Encryption",
+   "link": "https://www.macrumors.com/2026/12/03/apple-backs-warning-ai-threat-encryption/",
+   "summary": "Apple, Amazon, Anthropic, Google, Cloudflare, Microsoft, OpenAI, and Oracle have issued an extraordinary late-night joint statement urging organizations to adopt post-quantum encryption \"as soon as possible.\" The full statement: \"We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and…",
+   "source": "MacRumors",
+   "section_slug": "apple",
+   "published": "2026-12-03T10:30:21+00:00",
+   "image_url": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "Apple and other tech giants back US government’s new encryption guidance",
+   "link": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance/",
+   "summary": "As highlighted in a joint statement published on Anthropic’s website, Apple is among eight major technology companies backing the US government’s call to accelerate the transition to post-quantum cryptography following recent advances in AI. Here are the details. more…",
+   "source": "9to5Mac",
+   "section_slug": "apple",
+   "published": "2026-12-03T04:13:11+00:00",
+   "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2024/02/how-to-get-imessage-quantum-security-1.jpg?quality=82&strip=all&w=1600",
+   "also_covered_by": []
+  },
+  {
+   "title": "Bayern appealing Joshua Kimmich's 3-game ban for hair-pulling",
+   "link": "https://sports.yahoo.com/soccer/articles/bayern-appealing-joshua-kimmichs-3-112244476.html",
+   "summary": "MUNICH (AP) — Bayern Munich is appealing against Joshua Kimmich’s three-game ban for pulling an opponent’s hair, sporting director Christoph Freund said on Thursday.Kimmich, the Bayern captain while Manuel Neuer is injured, was sanctioned by the German soccer association ’s sports court on Tuesday for “an act of violent conduct against an opponent.",
+   "source": "Yahoo Sports",
+   "section_slug": "sports",
+   "published": "2026-12-03T11:22:44+00:00",
+   "image_url": null,
+   "also_covered_by": []
+  },
+  {
+   "title": "How to follow the FA Cup on the BBC this weekend",
+   "link": "https://sports.yahoo.com/soccer/articles/fa-cup-bbc-weekend-111948494.html",
+   "summary": "Our Ask Me Anything experts explain how to follow the FA Cup second round on TV and radio this weekend.",
+   "source": "Yahoo Sports",
+   "section_slug": "sports",
+   "published": "2026-12-03T11:19:48+00:00",
+   "image_url": "https://media.zenfs.com/en/bbc_us_articles_995/0933f982120f1afdc3f7cacc4f39187a.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "Strava’s latest data reveals who’s running fastest and how they’re training",
+   "link": "https://runningmagazine.ca/the-scene/stravas-latest-data-reveals-whos-running-fastest-and-how-theyre-training/",
+   "summary": "Young runners are racking up PBs, and even the most dedicated athletes on Strava are taking regular rest days",
+   "source": "Canadian Running",
+   "section_slug": "endurance",
+   "published": "2026-12-02T20:21:33+00:00",
+   "image_url": null,
+   "also_covered_by": []
+  },
+  {
+   "title": "Runners must break the marathon world record this Sunday in Valencia, or lose the million-euro prize",
+   "link": "https://runningmagazine.ca/the-scene/runners-must-break-the-marathon-world-record-this-sunday-in-valencia-or-lose-the-million-euro-prize/",
+   "summary": "The Valencia Marathon's €1 million bonus has gone unclaimed since it was introduced in 2023, and Sunday's race could be the last chance to cash in",
+   "source": "Canadian Running",
+   "section_slug": "endurance",
+   "published": "2026-12-02T18:14:34+00:00",
+   "image_url": null,
+   "also_covered_by": []
+  },
+  {
+   "title": "Before setting your 2027 goals, ask yourself these 5 uncomfortable questions",
+   "link": "https://www.fastcompany.com/91635157/before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals?utm_source=postup&utm_medium=email&utm_campaign=leadership&position=2&partner=newsletter&campaign_date=12032026",
+   "summary": "The leadership style that got you here can be exactly the thing holding you back now.",
+   "source": "Fast Company",
+   "section_slug": "leadership",
+   "published": "2026-12-03T10:37:00+00:00",
+   "image_url": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91635157-before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals.jpg",
+   "also_covered_by": []
+  },
+  {
+   "title": "What does it want?",
+   "link": "https://seths.blog/2026/12/what-does-it-want-2/",
+   "summary": "The system doesn’t actually ‘want’ anything, but asking the question helps us understand what we might want to do next. We don’t give the system what it wants because it wants it. We do it because we benefit, because feeding the system helps us get (at least for a while) where we hope to go. […]",
+   "source": "Seth Godin",
+   "section_slug": "leadership",
+   "published": "2026-12-03T10:03:00+00:00",
+   "image_url": null,
+   "also_covered_by": []
+  },
+  {
+   "title": "Carriers moved their bad Q3 numbers out of the spotlight",
+   "link": "https://www.lightreading.com/smartphones-devices/carriers-moved-their-bad-q3-numbers-out-of-the-spotlight",
+   "summary": "T-Mobile wouldn't give its Q3 postpaid phone churn. Recon Analytics puts it at 0.98%, up from 0.85%, and says phone accounts, not broadband, drove the increase.",
+   "source": "Light Reading",
+   "section_slug": "fiber-telecom",
+   "published": "2026-12-03T10:00:00+00:00",
+   "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt8bc1df4552eb3710/65046567b30caaeaed0cafcc/Red_landline_phone_receivers_hanging.jpg?width=720&quality=80&disable=upscale",
+   "also_covered_by": []
+  },
+  {
+   "title": "Greenwatch: Telcos plan for more extreme weather as climate talks stall",
+   "link": "https://www.lightreading.com/sustainability/greenwatch-telcos-plan-for-more-extreme-weather-as-climate-action-stalls",
+   "summary": "In a roundup of November's telecom sustainability news, we look at the growing need for network resilience, as well as energy efficient AI use.",
+   "source": "Light Reading",
+   "section_slug": "fiber-telecom",
+   "published": "2026-12-03T09:00:00+00:00",
+   "image_url": "https://eu-images.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt3eaa1e21b6ba9378/6511bf453da3ec53dd4396af/Sun_emerging_over_planet_earth_.jpeg?width=720&quality=80&disable=upscale",
+   "also_covered_by": []
+  },
+  {
+   "title": "Another PlayStation 5 system update has just gone live as Sony continues its fight against jailbreaks",
+   "link": "https://www.eurogamer.net/ps5-system-update-jailbreak-26-08-14-40-00",
+   "summary": "Sony has rolled out yet another system software update for the PS5. This new update, which comes just a few weeks after the last one, is once again dedicated to security and stability, assumedly trying to secure the console against jailbreaks. The newest firmware, update 26.08-14.40.00, is 1.267 GB, and is available to download now. Of course, as ever the…",
+   "source": "Eurogamer",
+   "section_slug": "video-games",
+   "published": "2026-12-03T11:14:10+00:00",
+   "image_url": "https://assetsio.gnwcdn.com/GTA-frame-rate.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "also_covered_by": []
+  },
+  {
+   "title": "Ringworld colony builder Arc of Icarus challenges you to raise a culture inside a tiny green oasis while tramping away from an icy apocalypse",
+   "link": "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-challenges-you-to-raise-a-culture-inside-a-tiny-green-oasis-while-tramping-away-from-an-icy-apocalypse",
+   "summary": "Playing Folk Emerging over the summer got me thinking about Civ-likes and other strategy games that centre the act of migration – not just plonking down a settlement and layering it up over centuries, but steadily moving around a changeable world, out of both curiosity and necessity. In Arc of Icarus, it's very much a necessity. Developed by 13B Productions…",
+   "source": "Rock Paper Shotgun",
+   "section_slug": "video-games",
+   "published": "2026-12-03T11:01:10+00:00",
+   "image_url": "https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "also_covered_by": []
+  }
+ ],
+ "quote": {
+  "text": "If you want to go fast, go alone. If you want to go far, go together.",
+  "author": "African proverb"
+ },
+ "weather": {
+  "place": "Fort Wayne",
+  "high_f": 57,
+  "low_f": 43,
+  "label": "Overcast",
+  "icon": "cloud"
+ }
+}
